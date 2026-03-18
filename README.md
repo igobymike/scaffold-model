@@ -31,6 +31,7 @@ The scaffold handles roughly 80% of the work. The agent handles the remaining 20
 | Document | Description |
 |----------|-------------|
 | [WHITEPAPER.md](WHITEPAPER.md) | Full paper: problem statement, model definition, working implementation, agent drift, entry protocol, consent layer, boundaries, scaffold store concept |
+| [SCAFFOLDS-VS-SKILLS.md](SCAFFOLDS-VS-SKILLS.md) | Detailed comparison of the scaffold model vs. ClawHub/OpenClaw skill registries — where they overlap, diverge, and how they compose |
 
 ## Working Implementation
 
